@@ -1,0 +1,31 @@
+{
+  "name": "multimedios-lab11",
+  "version": "1.0.0",
+  "description": "Web Components utilizando Shadow DOM, atributos reactivos, eventos, slots y CSS Parts.",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpx servor src/ index.html 1234 --reload",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "echo \"Build script\"",
+    "deploy": "gh-pages -d src"
+  },
+  "keywords": [
+    "web-components",
+    "shadow-dom",
+    "custom-elements",
+    "slots",
+    "css-parts",
+    "github-pages",
+    "ucr"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "happy-dom": "^20.9.0",
+    "servor": "^4.0.2",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7"
+  }
+}
